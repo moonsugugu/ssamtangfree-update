@@ -1,14 +1,8 @@
-version: 2.2.0
+version: 2.2.1
 files:
-  - url: https://github.com/moonsugugu/ssamtangfree-update/releases/download/v2.2.0/SsamtangFree-Setup-2.2.0.exe
-    sha512: xvxZZRWciaM7RsL0Pym99K8psRRBqLWY4yA0wCmm6VnUgj2U099heyVRcF+crVq7kdOLt8QqsSQn/OUt3wK1bA==
-    size: 252821507
-path: https://github.com/moonsugugu/ssamtangfree-update/releases/download/v2.2.0/SsamtangFree-Setup-2.2.0.exe
-sha512: xvxZZRWciaM7RsL0Pym99K8psRRBqLWY4yA0wCmm6VnUgj2U099heyVRcF+crVq7kdOLt8QqsSQn/OUt3wK1bA==
-releaseDate: '2026-10-25T18:08:02.506Z'
-note: >-
-  이 파일은 랜딩페이지 버전 감지용(raw.githubusercontent.com, CORS 허용)입니다.
-  실제 설치파일은 100MB 제한 때문에 이 저장소가 아니라 GitHub Release(위 url)에 있습니다.
-  앱 내부 자동 업데이트는 이 파일을 보지 않고 GitHub Releases API를 직접 봅니다(app-update.yml, provider: github).
-  랜딩페이지는 먼저 GitHub Releases API로 최신 릴리스를 찾고, 그게 안 될 때만 이 파일의 version을 씁니다.
-  그래도 새 버전을 낼 때 이 파일의 version·url·sha512·size를 함께 갱신해 두세요.
+  - url: https://github.com/moonsugugu/ssamtangfree-update/releases/download/v2.2.1/SsamtangFree-Setup-2.2.1.exe
+    sha512: WEqBQeA3DlICSwXlkk3LCyZSzAwcUFR8QN0TdDI1yaG/wdVWsraqkXmh1771M3N1ZqpY5dQha1QprDlcT+Pwcg==
+    size: 252822264
+path: https://github.com/moonsugugu/ssamtangfree-update/releases/download/v2.2.1/SsamtangFree-Setup-2.2.1.exe
+sha512: WEqBQeA3DlICSwXlkk3LCyZSzAwcUFR8QN0TdDI1yaG/wdVWsraqkXmh1771M3N1ZqpY5dQha1QprDlcT+Pwcg==
+releaseDate: '2026-11-06T04:23:46.570Z'
