@@ -1,8 +1,8 @@
-version: 2.2.1
+version: 2.9.4
 files:
-  - url: https://github.com/moonsugugu/ssamtangfree-update/releases/download/v2.2.1/SsamtangFree-Setup-2.2.1.exe
-    sha512: WEqBQeA3DlICSwXlkk3LCyZSzAwcUFR8QN0TdDI1yaG/wdVWsraqkXmh1771M3N1ZqpY5dQha1QprDlcT+Pwcg==
-    size: 252822264
-path: https://github.com/moonsugugu/ssamtangfree-update/releases/download/v2.2.1/SsamtangFree-Setup-2.2.1.exe
-sha512: WEqBQeA3DlICSwXlkk3LCyZSzAwcUFR8QN0TdDI1yaG/wdVWsraqkXmh1771M3N1ZqpY5dQha1QprDlcT+Pwcg==
-releaseDate: '2026-11-06T04:23:46.570Z'
+  - url: SsamtangFree-Setup-2.9.4.exe
+    sha512: WSvYsbYW4A4cCcjiHB02M5/veWaqIouFFCuRMrHCodxUsmKRp0pIkCmp0ua9jlrR7/bm0LbUOEmzCt8g6ZY1RQ==
+    size: 208559580
+path: SsamtangFree-Setup-2.9.4.exe
+sha512: WSvYsbYW4A4cCcjiHB02M5/veWaqIouFFCuRMrHCodxUsmKRp0pIkCmp0ua9jlrR7/bm0LbUOEmzCt8g6ZY1RQ==
+releaseDate: '2026-12-29T01:37:26.003Z'
