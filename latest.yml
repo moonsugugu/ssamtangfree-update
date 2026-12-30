@@ -1,8 +1,8 @@
-version: 2.9.5
+version: 3.0.0
 files:
-  - url: SsamtangFree-Setup-2.9.5.exe
-    sha512: kPhTi1Sr7Fp25T5JmLcA0wCWo4I3aabjEsL1LBDSWPRlEjqI2GuyDhZRPdZ1dl7/4QVjlKmdXbTJG0GrZu6w3A==
-    size: 208647256
-path: SsamtangFree-Setup-2.9.5.exe
-sha512: kPhTi1Sr7Fp25T5JmLcA0wCWo4I3aabjEsL1LBDSWPRlEjqI2GuyDhZRPdZ1dl7/4QVjlKmdXbTJG0GrZu6w3A==
-releaseDate: '2026-12-29T01:46:00.648Z'
+  - url: SsamtangFree-Setup-3.0.0.exe
+    sha512: emKnDEllnpZMiw6NL8Abc2Jk//Dvzj8IZJw9H4PDurKZPoXQ32DqNaJGK1OTxiIPeBi2mShor3ChJfkgbS7uIg==
+    size: 128756367
+path: SsamtangFree-Setup-3.0.0.exe
+sha512: emKnDEllnpZMiw6NL8Abc2Jk//Dvzj8IZJw9H4PDurKZPoXQ32DqNaJGK1OTxiIPeBi2mShor3ChJfkgbS7uIg==
+releaseDate: '2026-12-30T00:30:40.474Z'
